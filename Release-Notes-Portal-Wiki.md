@@ -1,5 +1,3 @@
-# Welcome to the Release Notes Portal wiki!
-
 ## Project Repositories
 [Frontend Repository](https://github.com/NTNU-IDATA2901-Group-2/NTNU-IDATA2901-Frontend)
 

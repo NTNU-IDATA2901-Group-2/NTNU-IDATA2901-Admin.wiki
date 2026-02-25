@@ -1,11 +1,13 @@
 This section will describe the project requirements, and will display relevant diagrams.
 
-# Use-Case diagrams
+# Use-Case
 [All Use-Case diagrams](https://github.com/NTNU-IDATA2901-Group-2/NTNU-IDATA2901-Admin/tree/main/Use-Case%20diagrams)
 
-**v1.0**
+![User defintions](https://github.com/NTNU-IDATA2901-Group-2/NTNU-IDATA2901-Admin/blob/main/Use-Case%20diagrams/User-Definitions.md)
 
-![Use-Case v1.2](https://github.com/NTNU-IDATA2901-Group-2/NTNU-IDATA2901-Admin/blob/main/Use-Case%20diagrams/Use-Case%20Suggestion%20v1.2.drawio.dark.png)
+**v1.2**
+
+![Use-Case v1.2](https://github.com/NTNU-IDATA2901-Group-2/NTNU-IDATA2901-Admin/blob/main/Use-Case%20diagrams/Use-Case%20Diagram%20v1.2..drawio.png)
 
 # Domain model
 

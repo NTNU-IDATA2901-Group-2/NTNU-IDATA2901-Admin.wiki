@@ -5,7 +5,7 @@ This section will describe the project requirements, and will display relevant d
 
 **v1.0**
 
-![Use-Case v1.0](https://github.com/NTNU-IDATA2901-Group-2/NTNU-IDATA2901-Admin/blob/main/Use-Case%20diagrams/Use-Case%20Suggestion%20v1.0.drawio.dark.png)
+![Use-Case v1.2](https://github.com/NTNU-IDATA2901-Group-2/NTNU-IDATA2901-Admin/blob/main/Use-Case%20diagrams/Use-Case%20Suggestion%20v1.2.drawio.dark.png)
 
 # Domain model
 
